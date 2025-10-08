@@ -1,1 +1,1 @@
-# react_files
+React front end codes, coupled with redux 
